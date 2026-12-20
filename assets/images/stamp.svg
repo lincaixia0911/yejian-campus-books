@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+  <defs>
+    <path id="ring" d="M120,24 a96,96 0 1,1 -0.1,0" fill="none"/>
+  </defs>
+  <g fill="none" stroke="#1F4D3A">
+    <circle cx="120" cy="120" r="112" stroke-width="1.5" opacity=".55"/>
+    <circle cx="120" cy="120" r="106" stroke-width="5" opacity=".92"/>
+    <circle cx="120" cy="120" r="78" stroke-width="1" opacity=".38"/>
+  </g>
+  <text font-family="Arial, sans-serif" font-size="11.5" letter-spacing="3.5" fill="#1F4D3A">
+    <textPath href="#ring" startOffset="3%">CAMPUS BOOK LOOP · READ · PASS · REPEAT · CAMPUS BOOK LOOP ·</textPath>
+  </text>
+  <text x="120" y="117" text-anchor="middle" font-family="STSong, SimSun, serif" font-size="39" font-weight="700" fill="#1F4D3A">页间</text>
+  <text x="120" y="142" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="10.5" letter-spacing="3" fill="#B34E2F">旧书新读</text>
+  <circle cx="120" cy="120" r="6" fill="#D95D39"/>
+</svg>

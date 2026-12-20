@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="580" viewBox="0 0 420 580" role="img" aria-labelledby="cover-title cover-desc">
+  <title id="cover-title">写给大家看的设计书（第4版）</title>
+  <desc id="cover-desc">页间校园旧书循环计划原创封面，作者 Robin Williams</desc>
+  <defs>
+    <pattern id="grain-b011" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#22342A" opacity=".10"/>
+      <circle cx="12" cy="11" r=".7" fill="#D45A35" opacity=".12"/>
+    </pattern>
+  </defs>
+  <rect width="420" height="580" fill="#EED9C4"/>
+  <rect width="420" height="580" fill="url(#grain-b011)"/>
+  <path d="M60 0V580" stroke="#22342A" stroke-width="1" opacity=".12"/><path d="M120 0V580" stroke="#22342A" stroke-width="1" opacity=".12"/><path d="M180 0V580" stroke="#22342A" stroke-width="1" opacity=".12"/><path d="M240 0V580" stroke="#22342A" stroke-width="1" opacity=".12"/><path d="M300 0V580" stroke="#22342A" stroke-width="1" opacity=".12"/><path d="M360 0V580" stroke="#22342A" stroke-width="1" opacity=".12"/><path d="M0 60H420" stroke="#22342A" stroke-width="1" opacity=".12"/><path d="M0 120H420" stroke="#22342A" stroke-width="1" opacity=".12"/><path d="M0 180H420" stroke="#22342A" stroke-width="1" opacity=".12"/><path d="M0 240H420" stroke="#22342A" stroke-width="1" opacity=".12"/><path d="M0 300H420" stroke="#22342A" stroke-width="1" opacity=".12"/><path d="M0 360H420" stroke="#22342A" stroke-width="1" opacity=".12"/><path d="M0 420H420" stroke="#22342A" stroke-width="1" opacity=".12"/><path d="M0 480H420" stroke="#22342A" stroke-width="1" opacity=".12"/><path d="M0 540H420" stroke="#22342A" stroke-width="1" opacity=".12"/>
+      <rect x="0" y="0" width="152" height="580" fill="#F8EBDD" opacity=".76"/>
+      <rect x="328" y="426" width="92" height="154" fill="#D45A35" opacity=".9"/>
+  <text x="38" y="42" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="10.5" letter-spacing="2.2" fill="#22342A" opacity=".78">页间 ／ CAMPUS BOOK LOOP</text>
+  <text x="382" y="42" text-anchor="end" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="10.5" letter-spacing="1.4" fill="#22342A" opacity=".78">NO.011</text>
+  <text font-family="STSong, SimSun, Songti SC, serif" font-size="54" font-weight="900" letter-spacing="-2" fill="#22342A"><tspan x="38" y="225.6">写给大家</tspan><tspan x="38" y="286.6">看的</tspan><tspan x="38" y="347.6">设计书</tspan></text>
+  <path d="M38 502h 344" stroke="#22342A" stroke-width="1" opacity=".38"/>
+  <text x="38" y="534" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="17" letter-spacing=".7" fill="#22342A">著 ／ Robin Williams</text>
+  <text x="38" y="558" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="9.5" letter-spacing="2.3" fill="#8F5E48">READ · PASS · REPEAT</text>
+  <g transform="translate(342 522)" fill="none" stroke="#D45A35" stroke-width="2">
+    <circle r="20"/>
+    <path d="M7-8c-4-2-8-1-12 2v15c4-3 8-3 12-1V-8Zm-2 17v-17" stroke-linejoin="round"/>
+  </g>
+</svg>

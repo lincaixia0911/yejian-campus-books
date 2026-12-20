@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="查看页间书库中每一本书的详细书况、书主纸条，并根据图书编号发起换书申请。">
+  <meta name="theme-color" content="#f5efe3">
+  <title>图书详情｜页间</title>
+  <link rel="icon" href="assets/images/logo-mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="vendor/bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body data-page="book">
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <header id="site-header"></header>
+
+  <main id="main">
+    <section class="detail-page" aria-label="图书详情">
+      <div class="container detail-root" id="detail-root" aria-live="polite" aria-busy="true">
+        <div class="detail-loading" aria-label="正在翻阅书目">
+          <div class="skeleton detail-skeleton__cover"></div>
+          <div class="detail-skeleton__content">
+            <div class="skeleton skeleton--line skeleton--short"></div>
+            <div class="skeleton skeleton--line skeleton--headline"></div>
+            <div class="skeleton skeleton--line"></div>
+            <div class="skeleton skeleton--line skeleton--medium"></div>
+            <div class="detail-skeleton__facts">
+              <div class="skeleton skeleton--fact"></div>
+              <div class="skeleton skeleton--fact"></div>
+              <div class="skeleton skeleton--fact"></div>
+              <div class="skeleton skeleton--fact"></div>
+            </div>
+            <div class="skeleton skeleton--line skeleton--medium"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <noscript><div class="noscript">请开启 JavaScript 以查看图书详情并发起换书申请。</div></noscript>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="在页间书库中按关键词、分类、书况筛选校园旧书，寻找下一本想换的书。">
+  <meta name="theme-color" content="#f5efe3">
+  <title>书库｜页间</title>
+  <link rel="icon" href="assets/images/logo-mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="vendor/bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body data-page="books">
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <header id="site-header"></header>
+
+  <main id="main">
+    <section class="page-masthead page-masthead--books">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="面包屑导航">
+          <a href="index.html">首页</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">书库</span>
+        </nav>
+        <div class="page-title-row">
+          <div data-reveal>
+            <p class="eyebrow">THE BOOKSHELF</p>
+            <h1>书库</h1>
+            <p>所有书都在这里，按分类、书况或一句模糊的记得，慢慢翻。</p>
+          </div>
+          <div class="page-title-row__stamp" aria-hidden="true" data-reveal>
+            <img src="assets/images/stamp.svg" alt="" width="180" height="180">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="catalog-section" aria-labelledby="catalog-heading">
+      <div class="container">
+        <h2 class="visually-hidden" id="catalog-heading">筛选与浏览书库</h2>
+        <div class="catalog-layout">
+          <aside class="filters" aria-label="筛选条件">
+            <form id="filter-form" class="filters__form">
+              <div class="filters__head">
+                <div>
+                  <p class="eyebrow">FILTER</p>
+                  <h2>把书库缩小一点</h2>
+                </div>
+                <button class="text-button filters__reset" type="reset">清空</button>
+              </div>
+
+              <div class="filter-group">
+                <label class="filter-label" for="catalog-search">关键词</label>
+                <div class="search-field">
+                  <span aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
+                  </span>
+                  <input id="catalog-search" class="filter-input" type="search" name="q" placeholder="书名 / 作者 / 标签" autocomplete="off">
+                </div>
+              </div>
+
+              <fieldset class="filter-group filter-group--plain">
+                <legend class="filter-label">分类</legend>
+                <div class="filter-options" id="category-options">
+                  <label class="filter-option"><input type="radio" name="category" value=""><span>全部</span><em>18</em></label>
+                  <label class="filter-option"><input type="radio" name="category" value="literature"><span>文学</span><em>3</em></label>
+                  <label class="filter-option"><input type="radio" name="category" value="social"><span>社科</span><em>3</em></label>
+                  <label class="filter-option"><input type="radio" name="category" value="tech"><span>科技</span><em>3</em></label>
+                  <label class="filter-option"><input type="radio" name="category" value="art"><span>艺术</span><em>3</em></label>
+                  <label class="filter-option"><input type="radio" name="category" value="life"><span>生活</span><em>3</em></label>
+                  <label class="filter-option"><input type="radio" name="category" value="textbooks"><span>教材</span><em>3</em></label>
+                </div>
+              </fieldset>
+
+              <fieldset class="filter-group filter-group--plain">
+                <legend class="filter-label">书况</legend>
+                <div class="filter-options filter-options--compact">
+                  <label class="filter-option"><input type="radio" name="condition" value=""><span>不限</span></label>
+                  <label class="filter-option"><input type="radio" name="condition" value="九五新"><span>九五新</span></label>
+                  <label class="filter-option"><input type="radio" name="condition" value="九成新"><span>九成新</span></label>
+                  <label class="filter-option"><input type="radio" name="condition" value="八成新"><span>八成新</span></label>
+                  <label class="filter-option"><input type="radio" name="condition" value="七成新"><span>七成新</span></label>
+                </div>
+              </fieldset>
+
+              <label class="switch-field">
+                <input type="checkbox" name="available" value="1">
+                <span class="switch-field__control" aria-hidden="true"></span>
+                <span>只看可交换的书</span>
+              </label>
+
+              <button type="button" class="btn btn--primary filters-mobile-done">查看结果</button>
+            </form>
+          </aside>
+
+          <div class="catalog-main">
+            <div class="catalog-toolbar">
+              <div>
+                <button type="button" class="btn btn--ghost btn--small filters-toggle" id="filters-toggle" aria-expanded="false" aria-controls="filter-form">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 6h16M7 12h10M10 18h4"/></svg>
+                  筛选
+                </button>
+                <p id="result-summary" class="result-summary" aria-live="polite">正在翻找书架…</p>
+              </div>
+              <label class="sort-control" for="sort-select">
+                <span>排序</span>
+                <select id="sort-select" class="sort-select">
+                  <option value="newest">最新上架</option>
+                  <option value="heat">最多人想换</option>
+                  <option value="title">书名 A-Z</option>
+                  <option value="year">出版年份</option>
+                </select>
+              </label>
+            </div>
+
+            <div id="active-filters" class="active-filters" aria-live="polite"></div>
+            <div id="book-grid" class="book-grid" aria-live="polite" aria-busy="true"></div>
+            <div id="pagination-root" class="pagination-root"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <noscript><div class="noscript">请开启 JavaScript 以使用书库的检索与筛选功能。</div></noscript>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

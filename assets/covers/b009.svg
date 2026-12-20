@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="580" viewBox="0 0 420 580" role="img" aria-labelledby="cover-title cover-desc">
+  <title id="cover-title">利用Python进行数据分析（第2版）</title>
+  <desc id="cover-desc">页间校园旧书循环计划原创封面，作者 Wes McKinney</desc>
+  <defs>
+    <pattern id="grain-b009" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#153C31" opacity=".10"/>
+      <circle cx="12" cy="11" r=".7" fill="#E5A84A" opacity=".12"/>
+    </pattern>
+  </defs>
+  <rect width="420" height="580" fill="#C8DDD4"/>
+  <rect width="420" height="580" fill="url(#grain-b009)"/>
+  <path d="M-28 588V238C-28 144 42 90 132 90s160 54 160 148v350H-28Z" fill="#E4F0EA" opacity=".95"/>
+      <path d="M300 580V330c0-70 44-112 112-112s112 42 112 112v250H300Z" fill="#E5A84A" opacity=".88"/>
+      <path d="M0 480h420" stroke="#153C31" stroke-width="1.4" opacity=".26"/>
+  <text x="38" y="42" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="10.5" letter-spacing="2.2" fill="#153C31" opacity=".78">页间 ／ CAMPUS BOOK LOOP</text>
+  <text x="382" y="42" text-anchor="end" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="10.5" letter-spacing="1.4" fill="#153C31" opacity=".78">NO.009</text>
+  <text font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="41" font-weight="900" letter-spacing="-2" fill="#153C31"><tspan x="38" y="237.5">利用Python</tspan><tspan x="38" y="283.8">进行</tspan><tspan x="38" y="330.1">数据分析</tspan></text>
+  <path d="M38 502h 344" stroke="#153C31" stroke-width="1" opacity=".38"/>
+  <text x="38" y="534" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="17" letter-spacing=".7" fill="#153C31">著 ／ Wes McKinney</text>
+  <text x="38" y="558" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="9.5" letter-spacing="2.3" fill="#4B6C5D">READ · PASS · REPEAT</text>
+  <g transform="translate(342 522)" fill="none" stroke="#E5A84A" stroke-width="2">
+    <circle r="20"/>
+    <path d="M7-8c-4-2-8-1-12 2v15c4-3 8-3 12-1V-8Zm-2 17v-17" stroke-linejoin="round"/>
+  </g>
+</svg>

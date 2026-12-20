@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="580" viewBox="0 0 420 580" role="img" aria-labelledby="cover-title cover-desc">
+  <title id="cover-title">美的历程</title>
+  <desc id="cover-desc">页间校园旧书循环计划原创封面，作者 李泽厚</desc>
+  <defs>
+    <pattern id="grain-b012" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#F4E4CB" opacity=".10"/>
+      <circle cx="12" cy="11" r=".7" fill="#D7B36A" opacity=".12"/>
+    </pattern>
+  </defs>
+  <rect width="420" height="580" fill="#56383D"/>
+  <rect width="420" height="580" fill="url(#grain-b012)"/>
+  <circle cx="286" cy="186" r="164" fill="#6D4A50" opacity=".9"/>
+      <circle cx="286" cy="186" r="122" fill="none" stroke="#D7B36A" stroke-width="22" opacity=".86"/>
+      <circle cx="286" cy="186" r="68" fill="#D7B36A" opacity=".9"/>
+      <circle cx="286" cy="186" r="196" fill="none" stroke="#F4E4CB" stroke-width="1" opacity=".18"/>
+  <text x="38" y="42" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="10.5" letter-spacing="2.2" fill="#F4E4CB" opacity=".78">页间 ／ CAMPUS BOOK LOOP</text>
+  <text x="382" y="42" text-anchor="end" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="10.5" letter-spacing="1.4" fill="#F4E4CB" opacity=".78">NO.012</text>
+  <text font-family="STSong, SimSun, Songti SC, serif" font-size="66" font-weight="900" letter-spacing="-2" fill="#F4E4CB"><tspan x="38" y="251.9">美的</tspan><tspan x="38" y="326.5">历程</tspan></text>
+  <path d="M38 502h 344" stroke="#F4E4CB" stroke-width="1" opacity=".38"/>
+  <text x="38" y="534" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="17" letter-spacing=".7" fill="#F4E4CB">著 ／ 李泽厚</text>
+  <text x="38" y="558" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="9.5" letter-spacing="2.3" fill="#E7CEAE">READ · PASS · REPEAT</text>
+  <g transform="translate(342 522)" fill="none" stroke="#D7B36A" stroke-width="2">
+    <circle r="20"/>
+    <path d="M7-8c-4-2-8-1-12 2v15c4-3 8-3 12-1V-8Zm-2 17v-17" stroke-linejoin="round"/>
+  </g>
+</svg>
